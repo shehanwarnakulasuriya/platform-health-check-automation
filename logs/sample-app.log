@@ -1,0 +1,5 @@
+2025-01-01 10:00:00 INFO Application started
+2025-01-01 10:01:00 WARN Database connection slow
+2025-01-01 10:02:00 ERROR Failed to connect to payment service
+2025-01-01 10:03:00 INFO Retrying connection
+2025-01-01 10:04:00 ERROR Timeout while calling external API
